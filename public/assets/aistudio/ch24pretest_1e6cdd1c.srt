@@ -1,0 +1,351 @@
+1
+00:00:00,000 --> 00:00:06,533
+Question 1 
+1 part 1 of 1 point 
+A patient displays swelling of his parotid glands, which makes you suspect mumps. You ask this patient when 
+the onset of swelling occurred, because if this patient is sick with mumps, he should avoid contact with other 
+people for how many days after the appearance of the swelling? 
+A. 5 days 
+B. 3 months 
+C. 24 hours 
+D. 2 weeks 
+Excellent! 
+Sick patients should avoid contact with other people for 5 days after the swelling appears.
+
+2
+00:00:08,016 --> 00:00:08,583
+Question 2 
+1 part 1 of 1 point 
+At a nursing home, there have been several recent cases of pneumococcal pneumonia. You learn from a 
+resident of the home that visits there have sharply declined because of this. What do you say about this issue? 
+A. Most cases of infection from this disease occur from contact with visitors to places like nursing 
+homes. 
+B. Visitors are right to stay away until the exact cause has been determined. 
+C. Currently healthy people are at greatest risk for infection from this disease. 
+D. Close contact for long periods is usually required for the infection to spread to a healthy person. 
+Well done! 
+Close contact for long periods is usually required for the infection to spread to a healthy person. The 
+visitors are being overly cautious, and the populations at the greatest risk from this disease are those at 
+the extremes of age or with compromised immune systems. Visitors to places like nursing homes are not 
+the cause of most cases of this infection.
+
+3
+00:00:09,600 --> 00:00:10,166
+Question 3 
+1 part 1 of 1 point 
+What is a decubitus ulcer? 
+A. A pressure sore that results from staying in one position for too long 
+B. An infection of the genitourinary system 
+C. A sign of a compromised immune system in a pneumonia patient 
+D. An inflammation of the tissues surrounding the brain and spinal cord 
+Well done! 
+Pressure sores, also called decubitus ulcers or bedsores, result from staying in one position too long, are 
+the result of skin and tissue breaking down, and can easily become infected.
+
+4
+00:00:11,450 --> 00:00:12,050
+Question 4 
+1 part 1 of 1 point 
+For an infection of the skin to generalize to sepsis, what must there be? 
+A. Meningitis 
+B. Decubitus ulcers 
+C. History of abdominal surgery 
+D. A break in the continuity of the skin 
+Fantastic! 
+Any significant opening of the skin can lead to infection that generalizes. For example, a long-term 
+intravenous catheter, a tracheostomy, or a gastrostomy tube can all lead to this condition.
+
+5
+00:00:13,400 --> 00:00:13,933
+Question 5 
+1 part 1 of 1 point 
+What is the incubation period? 
+A. The interval during which the body develops a response to infection 
+B. The time from exposure to a pathogen to development of first symptoms 
+C. An overreaction of the body to infection that damages the body's own tissues 
+D. The interval when the patient is shedding or releasing infectious material 
+Fantastic! 
+When an infection causes illness, the time from exposure to development of the first symptoms is called 
+the incubation period. The interval during which the patient is shedding or releasing infectious material is 
+the communicable period, when the microbe can be potentially transmitted.
+
+6
+00:00:16,000 --> 00:00:16,533
+Question 6 
+1 part 1 of 1 point 
+Which patient, based on SIRS criteria, merits a sepsis alert? 
+A. AMS, T 103°F, P 100, R 28, and BP 88/58 
+B. AMS, T 99°F, P 90, R 20, and BP 90/60 
+C. No AMS, T 98.6°F, P 88, R 20, and BP 100/70 
+D. No AMS, T 100°F, P 92, R 20, and BP 92/62 
+Nice work! 
+The patient with AMS, T 103°F, P 100, R 28, and BP 88/58 has signs that all meet SIRS criteria. The other 
+patients have signs meeting only one or none of the SIRS criteria.
+
+7
+00:00:18,316 --> 00:00:18,850
+Question 7 
+1 part 1 of 1 point 
+Your partner is reluctant to treat a patient he learns is infected with HIV. What do you do? 
+A. Agree to treat the patient while your partner prepares the ambulance for transport. 
+B. Remind him that healthcare providers can avoid infection with Standard Precautions. 
+C. It's impossible for HIV to be transmitted from person to person, so he should relax. 
+D. Advise the patient that safe prehospital care for HIV-infected patients is impossible. 
+Fantastic! 
+You should remind your partner that healthcare providers can avoid infection with proper use of Standard 
+Precautions.
+
+8
+00:00:20,900 --> 00:00:21,416
+Question 8 
+1 part 1 of 1 point 
+Which statement regarding using signs of systemic inflammatory response syndrome as criteria for identifying 
+patients with sepsis is true? 
+A. Patients without sepsis typically present with one or none of the SIRS criteria. 
+B. SIRS criteria are extremely precise and predictive of sepsis most of the time. 
+C. Patients with sepsis will present with at least two of the SIRS criteria. 
+D. Trauma patients may present with two or more SIRS signs even without sepsis. 
+Well done! 
+Unfortunately, the SIRS criteria are fairly vague, and many patients without sepsis will have two or more 
+abnormal findings, as in the case of trauma patients. Similarly, there are a number of patients with sepsis 
+who will not have two or more abnormal findings.
+
+9
+00:00:23,033 --> 00:00:23,583
+Question 9 
+1 part 1 of 1 point 
+A patient tells you that he has heard that receiving flu vaccinations can often be harmful and rarely works 
+anyway, so they should be avoided. What do you tell him? 
+A. If you've had the flu before, then a vaccination isn't necessary, but otherwise everyone should be 
+vaccinated once. 
+B. An influenza vaccination will protect against every type of flu in nearly all cases, and never has 
+adverse effects. 
+C. An influenza vaccination won't always protect against every type of flu, but it rarely has adverse 
+effects, and is often effective. 
+D. Adverse effects from influenza vaccinations aren't that severe, so it's really not that much of a risk 
+to get one. 
+Well done! 
+Each year, an influenza vaccine is released that works against several of the viruses that scientists believe 
+will be the most common that season. Some years their educated guesses are better than others, but
+
+10
+00:00:24,483 --> 00:00:25,150
+Question 10 
+1 part 1 of 1 point 
+When the SARS outbreak occurred, what did the scientific medical community do? 
+A. Remained silent until SARS was diagnosed in their country. 
+B. National and international agencies worked diligently to discover the microbes that cause the 
+disease. 
+C. Recommended all healthcare workers to reduce the number of hours they are working around 
+infected individuals to no more than 2 hours per episode. 
+D. Disseminated information to healthcare providers and institutions that stated individuals should 
+remain indoor at all times. 
+Nice work! 
+In response to SARS outbreak, the CDC, the World Health Organization, and other national and 
+international agencies worked diligently to discover the microbe that causes the disease, an effective 
+treatment for it, and how to prevent its spread.
+
+11
+00:00:26,033 --> 00:00:26,733
+Question 11 
+1 part 1 of 1 point 
+For which disease would prevention efforts focus on proper hand hygiene and food-preparation techniques? 
+A. Hepatitis B 
+B. Hepatitis C 
+C. Hepatitis A 
+D. Hepatitis D 
+Nice work! 
+Prevention efforts for hepatitis A focus on proper hand hygiene and food-preparation techniques because 
+this disease is transmitted through the fecal oral route, which is not the route of transmission for these 
+other diseases.
+
+12
+00:00:27,550 --> 00:00:28,133
+Question 12 
+1 part 1 of 1 point 
+In a patient with a heart rate over 90, what other sign, using SIRS criteria, would urge you to give the ED a sepsis 
+alert? 
+A. BP 80/50 
+B. R 18 
+C. SPO2 of 92% 
+D. T 37°C 
+Fantastic! 
+If the patient has a heart rate over 90 and a systolic blood pressure below 90, then this patient meets two 
+of the SIRS criteria, which should urge you to give the ED a sepsis alert.
+
+13
+00:00:29,366 --> 00:00:29,933
+Question 13 
+1 part 1 of 1 point 
+In an adult with a documented or suspected infection, there is a higher risk of sepsis if the patient has how many 
+signs of systemic inflammatory response syndrome. 
+A. two or more 
+B. one or more 
+C. three or more 
+D. four or more 
+Nice work! 
+In an adult with a documented or suspected infection, there is a higher risk of sepsis if the patient has two 
+or more signs of systemic inflammatory response syndrome.
+
+14
+00:00:30,766 --> 00:00:31,350
+Question 14 
+1 part 1 of 1 point 
+In a patient experiencing sepsis who has not progressed to septic shock, you would expect to see which of 
+these? 
+A. Capillary permeability is causing internal fluid loss. 
+B. The patient has become hypotensive. 
+C. The ability to produce white blood cells may be limited or exhausted. 
+D. Vasodilation is preventing blood from returning to the heart. 
+Well done! 
+During sepsis, the ability to produce white blood cells may be limited or exhausted. The other findings are 
+indicative of septic shock.
+
+15
+00:00:32,450 --> 00:00:32,983
+Question 15 
+1 part 1 of 1 point 
+In sepsis, the body: 
+A. overreacts and secretes substances that hurt cells, tissues, and organs. 
+B. repairs organs and tissues damaged by infectious organisms. 
+C. prevents pathogens from entering and multiplying within the body. 
+D. responds normally and productively to a life-threatening condition. 
+Good job! 
+Sepsis is a life-threatening condition resulting from an abnormal and counterproductive response by the 
+body that causes damage to tissues and organs. The body overreacts and secretes substances that, 
+instead of helping, hurt cells, tissues, and organs.
+
+16
+00:00:34,450 --> 00:00:34,950
+Question 16 
+1 part 1 of 1 point 
+Why are Standard Precautions necessary in addition to vaccinations to prevent the spread of disease? 
+A. Vaccinations don't exist for every type of infection. 
+B. Vaccinations only protect against bacterial infections. 
+C. Vaccinations are often ineffective. 
+D. It is unknown how long the effects of vaccinations last. 
+Nice work! 
+Standard Precautions are necessary in addition to vaccinations to prevent the spread of disease because 
+vaccinations don't exist for every type of infection, and not every person has every available vaccination.
+
+17
+00:00:36,550 --> 00:00:37,066
+Question 17 
+1 part 1 of 1 point 
+A patient with HIV who is a teacher tells you he has faced protests from parents who are against his continuing 
+to teach. He has been receiving treatment with antiviral medication for a long time. What do you tell him? 
+A. Perhaps he should consider a different kind of educational role. 
+B. He is still highly contagious, so better safe than sorry. 
+C. It's likely that his medication has mostly suppressed the virus. 
+D. Those parents are right to be concerned for their children. 
+Excellent! 
+Treatment has led to many patients' having undetectable viral loads, making it virtually impossible for 
+them to transmit the virus. Given that this patient has been receiving antiviral treatment for a long time, it's 
+likely that he's no longer an infection risk. The other answers validate the panic-driven view that he is 
+highly contagious.
+
+18
+00:00:38,066 --> 00:00:38,616
+Question 18 
+1 part 1 of 1 point 
+A patient with a compromised immune system is likely to have lowered: 
+A. virulence. 
+B. route. 
+C. dose. 
+D. resistance. 
+Fantastic! 
+A person with a functioning immune system can fight off many infections that patients with compromised 
+immune systems and lowered resistance, such as chemotherapy patients, will not be able to fight off.
+
+19
+00:00:40,216 --> 00:00:41,033
+Question 19 
+1 part 1 of 1 point 
+When an antibiotic is some bacteria can survive, and their offspring carry the ability to resist that 
+antibiotic. 
+A. underused or used improperly 
+B. overprescribed but used properly 
+C. overprescribed but underused 
+D. overused or used improperly 
+Nice work! 
+When an antibiotic is overused or used improperly, some bacteria can survive, and their offspring carry 
+the ability to resist that antibiotic.
+
+20
+00:00:43,233 --> 00:00:44,066
+Question 20 
+1 part 1 of 1 point 
+The means by which a pathogen enters the body is its: 
+A. route. 
+B. incubation period. 
+C. resistance. 
+D. communicable period. 
+Excellent! 
+The mechanism by which the pathogen enters the body is known as the "route."
+
+21
+00:00:46,400 --> 00:00:47,383
+Question 21 
+1 part 1 of 1 point 
+Pertussis outbreaks have become more common in your state in recent years. If people express their concerns 
+about this to you, what do you tell them? 
+A. Antibiotics are the best means of prevention. 
+B. People should wear N-95 respirators daily as a precautionary measure. 
+C. People should avoid places like homeless shelters, nursing homes, and jails. 
+D. The disease can be prevented by vaccination. 
+Excellent! 
+The disease can be prevented by vaccination. Antibiotics can reduce the period of communicability but 
+are not a means of prevention. Homeless shelters, nursing homes, and jails are high-risk locations for 
+tuberculosis. N-95 respirators are a necessary precaution for tuberculosis.
+
+22
+00:00:49,450 --> 00:00:50,133
+Question 22 
+1 part 1 of 1 point 
+For how long is a patient with croup contagious? 
+A. From the beginning of the incubation period until the end of treatment 
+B. Only after the patient becomes symptomatic and for 10 days after that 
+C. Only during the incubation period, and not when the patient becomes symptomatic 
+D. During the incubation period and until 10 days after symptoms start 
+Well done! 
+A patient with croup can infect others during the incubation period and up until 10 days after symptoms 
+start.
+
+23
+00:00:51,600 --> 00:00:52,566
+Question 23 
+1 part 1 of 1 point 
+Sepsis can develop when an infection: 
+A. incubates. 
+B. is communicable. 
+C. is resistant. 
+D. spreads. 
+Fantastic! 
+When infectious organisms spread, sepsis can develop as the infection overwhelms the body. Every 
+infection has an incubation period, and infections that are communicable can travel from one person to 
+another. The body is resistant to infection to varying degrees.
+
+24
+00:00:54,000 --> 00:00:55,683
+Question 24 
+1 part 1 of 1 point 
+Which is not a Standard Precaution? 
+A. Wear a respiratory mask when a contagion is airborne. 
+B. Protect the face and eyes when treating coughing patients. 
+C. Maintain a 10-foot distance from infected persons. 
+D. Dispose of soiled gloves in appropriate receptacles. 
+Good job! 
+Standard Precautions include appropriate use of disposable gloves, eyewear, face protection, and 
+respiratory protection, but they do not include maintaining a set distance from infected persons.
+
+25
+00:00:55,683 --> 00:00:58,277
+My score 
+submitted 12/09/26 at 12:55 PM 100% 
+24/24 pts 
+This assignment contains: 
+24 Questions 
+Study Plan updated! 
+Your Study Plan will recommend what to study next based on your 
+assignment results.
+

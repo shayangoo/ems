@@ -1,0 +1,320 @@
+1
+00:00:00,000 --> 00:00:05,350
+Question 1 
+1 part 1 of 1 point 
+Which statement describes viruses? 
+A. They can reproduce inside or outside the body. 
+B. They need either DNA or RNA to reproduce. 
+C. Some of them are necessary for the body's survival. 
+D. They cannot survive for long inside a host. 
+Fantastic! 
+Viruses have a protein coat or shell that encloses what they need to reproduce, either DNA or RNA.
+
+2
+00:00:06,383 --> 00:00:07,050
+Question 2 
+1 part 1 of 1 point 
+You are leading an educational session at a high school, and one of the students asks if AIDS can be spread by 
+hugging. How do you respond? 
+A. Tell the student that isn't how AIDS spreads, and then summarize the routes of transmission. 
+B. Say that no, it can't be spread that way, and statements like this indicate discrimination against 
+individuals with AIDS. 
+C. Admit that it's difficult to predict how HIV can be transmitted, so whether a hug is dangerous is 
+unknown. 
+D. The truth is that any contact with an AIDS patient carries a small risk of infection. 
+Good job! 
+You need to not only tell the student that hugs don't transmit AIDS, but also explain how AIDS is 
+transmitted. Labeling a belief as discrimination misses an opportunity for additional education, is likely to 
+make the student who asked the question feel shamed, and will discourage additional questions. The 
+other answers are false.
+
+3
+00:00:08,066 --> 00:00:08,733
+Question 3 
+1 part 1 of 1 point 
+A measles outbreak occurs in the city where you work as an EMT. Which concern is valid regarding this 
+disease? 
+A. Measles patients should be quarantined with high-risk populations. 
+B. Measles is an extremely contagious disease. 
+C. Everyone in the area should receive immune globulin. 
+D. Measles is a danger because no effective vaccine exists. 
+Well done! 
+Measles is one of the most easily spread diseases known to humanity. It is spread by inhaling droplets in 
+the air or by contact with nose and throat secretions. It can be spread from one person to another from 4 
+days before the rash starts until 4 days after. Most outbreaks occur among patients who have not been 
+vaccinated. People with a high risk of complications may be candidates to receive immune globulin. 
+Measles patients should be kept away from high-risk populations.
+
+4
+00:00:09,550 --> 00:00:10,083
+Question 4 
+1 part 1 of 1 point 
+For an infection to progress to sepsis, it has to: 
+A. spread to the bloodstream or certain organ systems. 
+B. endure for longer than the usual course of infection. 
+C. remain localized to a specific organ or system. 
+D. create antibodies for the body's own tissue. 
+Nice work! 
+When an infection worsens, it can spread to the bloodstream or certain organ systems and cause life-
+threatening changes in the body, a systemic reaction known as sepsis.
+
+5
+00:00:11,000 --> 00:00:11,500
+Question 5 
+1 part 1 of 1 point 
+In which disease might you see small white or bluish-white spots on the inside of the cheek called Koplik spots? 
+A. Mumps 
+B. Hepatitis A 
+C. Measles 
+D. Influenza. 
+Fantastic! 
+Measles, or rubeola, is a highly infectious viral disease that starts with a fever, cough, and eye irritation. 
+You may also see small white or bluish-white spots on the inside of the cheek, which are called Koplik 
+spots.
+
+6
+00:00:12,450 --> 00:00:13,100
+Question 6 
+1 part 1 of 1 point 
+Repeated hepatitis A outbreaks at a local homeless shelter have made people reluctant to volunteer there. What 
+could be done to address this? 
+A. Close the shelter. 
+B. Review the shelter's hand hygiene and food-preparation protocols. 
+C. Organize an effort to thoroughly clean the entire shelter. 
+D. Direct volunteers to other shelters. 
+Excellent! 
+If hepatitis A outbreaks keep occurring at this shelter, something is wrong with the hand hygiene and 
+food-preparation protocols at this facility. Closing the shelter or directing volunteers to other shelters 
+doesn't address the problem, and cleaning the entire shelter once won't address the specific reason 
+these outbreaks have occurred.
+
+7
+00:00:14,083 --> 00:00:14,716
+Question 7 
+1 part 1 of 1 point 
+A patient presents with vital signs of T 98.9 P 118, R 30, and BP 100/60. Based on these stats and using SIRS 
+criteria, do you give the emergency department a sepsis alert? 
+A. No, because only the respiratory rate meets SIRS criteria 
+B. Yes, because of the temperature and blood pressure findings 
+C. Yes, because of the heart and respiratory rates 
+D. No, because only the blood pressure finding meets SIRS criteria 
+Fantastic! 
+The patient's heart rate is over 90 and respiratory rate is greater than 20, so this patient meets the SIRS 
+criteria.
+
+8
+00:00:15,666 --> 00:00:16,283
+Question 8 0 
+1 part 1 of 1 point 
+How does the dose affect the chances of infection following exposure? 
+A. A person with a functioning immune system can fight off many infections. 
+B. The number of microbes introduced affects the likelihood of illness. 
+C. Swallowing a virus will not necessarily lead to infection. 
+D. Some viruses that enter through the bloodstream are fatal. 
+Well done! 
+The dose of the pathogen has a lot to do with whether infection occurs. The greater the number of 
+microbes introduced, the more likely the patient will become ill.
+
+9
+00:00:17,616 --> 00:00:18,266
+Question 9 
+1 part 1 of 1 point 
+A patient presents with new-onset altered mental status and vital signs of T 101.3°F, P 90, R 20, and BP 90/60. 
+Based on these stats and using SIRS criteria, do you give the emergency department a sepsis alert? 
+A. No, because only the temperature meets the SIRS criteria 
+B. Yes, because both the temperature and blood pressure meet the SIRS criteria 
+C. Yes, because the temperature and altered mental status meet the SIRS criteria 
+D. No, because only the blood pressure meets the SIRS criteria 
+Nice work! 
+The temperature meets SIRS criteria by exceeding 101°F, and the new-onset altered mental status also 
+meets those criteria.
+
+10
+00:00:19,383 --> 00:00:19,883
+Question 10 
+1 part 1 of 1 point 
+A sign of systemic inflammatory response syndrome is a: 
+A. diastolic blood pressure lower than 90 mmHg. 
+B. systolic blood pressure lower than 90 mmHg. 
+C. diastolic blood pressure higher than 90 mmHg. 
+D. systolic blood pressure higher than 90 mmHg. 
+Fantastic! 
+A systolic blood pressure lower than 90 mmHg is a sign of SIRS.
+
+11
+00:00:20,850 --> 00:00:21,533
+Question 11 
+1 part 1 of 1 point 
+If a patient dies from a disease that was easily curable with an antibiotic several years ago, what has likely 
+occurred? 
+A. The patient had complicating factors that increased the virulence of the disease. 
+B. A virus is now causing the disease, and needs to be treated with an antiviral. 
+C. The bacteria causing the disease have become immune to the antibiotic. 
+D. The patient was extremely old or young, or immunocompromised. 
+Nice work! 
+As bacteria become immune to a new antibiotic, patients may get infections that are no longer treatable, 
+and patients may die from diseases that were easily cured a few years ago.
+
+12
+00:00:22,916 --> 00:00:23,483
+Question 12 
+1 part 1 of 1 point 
+What type of infection is unlikely to lead to sepsis? 
+A. Localized 
+B. Systemic 
+C. Acute 
+D. Communicable 
+Fantastic! 
+Minor infections might not have any symptoms or might remain restricted to just one area.
+
+13
+00:00:24,533 --> 00:00:25,383
+Question 13 
+1 part 1 of 1 point 
+What disease of the respiratory system is often implicated in causing sepsis? 
+A. Pneumonia 
+B. Pancreatitis 
+C. Prostatitis 
+D. Meningitis 
+Fantastic! 
+The lungs are a part of the body where infection is often associated with sepsis, especially in cases of 
+pneumonia. The other illnesses affect different body systems.
+
+14
+00:00:26,666 --> 00:00:28,583
+Question 14 
+1 part 1 of 1 point 
+What outbreak in 2003 caused panic when it seemed to explode around the globe? 
+A. MERS-CoV 
+B. Zika 
+C. SARS 
+D. EVD 
+Nice work! 
+In 2003, severe acute respiratory syndrome (SARS) caused panic when it seemed to explode around the 
+globe. Outbreaks of Ebola virus disease (EVD) and Middle East respiratory syndrome (MERS-CoV) have 
+led to similar reactions, as did the Zika virus, but not specifically in 2003.
+
+15
+00:00:29,933 --> 00:00:32,016
+Question 15 
+1 part 1 of 1 point 
+A patient who has a history of shingles continues to complain of pain several weeks after the rash has healed. 
+Given this information, which is the best interpretation of the patient's complaint? 
+A. The cause for the pain is some unreported problem. 
+B. The pain is likely a result of postherpetic neuralgia. 
+C. The patient is lying, and not experiencing any pain. 
+D. The pain is likely psychosomatic, and not related to the shingles. 
+Excellent! 
+A small but significant number of people who get shingles experience postherpetic neuralgia, which is 
+characterized by chronic pain long after the rash disappears. There is an adult vaccine for prevention of 
+shingles, and antiviral medication may help to reduce the risk of postherpetic neuralgia.
+
+16
+00:00:34,550 --> 00:00:35,416
+Question 16 
+1 part 1 of 1 point 
+Bacteria are living organisms that: 
+A. need to be inside a host to reproduce. 
+B. have few if any beneficial uses. 
+C. have a protein coat or shell. 
+D. consist of a single cell. 
+Fantastic! 
+Bacteria are living organisms that consist of a single cell.
+
+17
+00:00:39,050 --> 00:00:45,483
+Question 17 
+1 part 1 of 1 point 
+You are called to the apartment of a person with HIV who had experienced a heat emergency. As you are 
+treating this patient, she tells you that her neighbors avoid her because they think any exposure to her is 
+dangerous. You: 
+A. make a mental note to complain to the building superintendent about these neighbors. 
+B. offer to scold these neighbors on her behalf to make them aware that their concerns are foolish. 
+C. assure her that she doesn't present any health risk to her neighbors from casual contact. 
+D. tell her that her neighbors are discriminating against her, but you and your partner support her. 
+Well done! 
+HIV doesn't spread through the kinds of casual, everyday contact that this person would have with her 
+neighbors. Her neighbors' viewpoint reflects an ignorance of the facts, but scolding them, complaining to 
+the superintendent, and labeling them as discriminators are distractions from providing care to the patient.
+
+18
+00:00:51,016 --> 00:00:51,766
+Question 19 
+1 part 1 of 1 point 
+Which statement regarding transmission of chickenpox is TRUE? 
+A. Chickenpox is transmissible only to individuals with a genetic susceptibility to the disease. 
+B. Chickenpox is not very contagious, and typically only spreads through prolonged exposure. 
+C. Chickenpox is very contagious and easily spread by direct person-to-person contact. 
+D. Chickenpox is ordinarily only a danger when in contact with contaminated food or feces. 
+Nice work! 
+Chickenpox is very contagious, and easily spread by direct person-to-person contact, as well as airborne 
+spread of the fluid from the rash on the skin or from the mucous membranes.
+
+19
+00:00:54,500 --> 00:00:55,666
+Question 20 
+1 part 1 of 1 point 
+Why is the presence of a urinary catheter a common source of sepsis? 
+A. It can lead to the formation of pressure sores. 
+B. It allows microbes to enter the urinary tract. 
+C. It frequently causes inflammation of the pancreas. 
+D. It compromises the immune response in very young and elderly patients. 
+Fantastic! 
+The presence of a urinary catheter allows microbes to enter the urinary tract much more easily, and is a 
+common source of sepsis.
+
+20
+00:00:59,600 --> 00:01:00,583
+Question 21 
+1 part 1 of 1 point 
+A patient is infected with hepatitis A. She says she is afraid that other people hearing about her infection will 
+think she is unclean. She insists that she observes good personal hygiene. What is the best response to this 
+patient? 
+A. The patient needs to wash her hands more carefully. 
+B. Some people contract the disease from improperly prepared food, which has nothing to do with 
+cleanliness. 
+C. You need to make her infection publicly known as a safety measure. 
+D. Hepatitis A is a bloodborne illness, and doesn't have to do with hygiene. 
+Well done! 
+The route of transmission for the patient's illness may have been through improper food preparation and 
+no fault of her own. Although improper hand hygiene may also have been responsible, it's improper to 
+assume the patient did not perform proper hand hygiene. Hepatitis A is transmitted by the fecal-oral 
+route. You don't need to make the infection publicly known.
+
+21
+00:01:03,816 --> 00:01:06,150
+Question 22 
+1 part 1 of 1 point 
+Which is a Standard Precaution strategy? 
+A. Using disposable gloves 
+B. Getting the appropriate vaccinations 
+C. Quarantining infected people into a confined area 
+D. Avoiding contact with infected people 
+Nice work! 
+Using disposable gloves is a Standard Precaution.
+
+22
+00:01:09,300 --> 00:01:09,850
+Question 23 
+1 part 1 of 1 point 
+What is a sign of systemic inflammatory response syndrome? 
+A. Respiratory rate 10-12 
+B. Heart rate over 80 
+C. Temperature lower that 96.8°F 
+D. Systolic blood pressure higher than 100 mmHg 
+Nice work! 
+A temperature lower than 96.8°F is one of the signs of SIRS.
+
+23
+00:01:12,450 --> 00:01:14,130
+Question 24 
+1 part 1 of 1 point 
+Other than Standard Precautions, what is the most effective method of preventing the spread of disease? 
+A. Getting the appropriate vaccinations 
+B. Drinking 8-10 glasses of water daily 
+C. Using antibacterial soap whenever possible 
+D. Taking antibiotic drugs as a preventive measure 
+Well done! 
+Other than Standard Precautions, getting the appropriate vaccinations is the most effective method of 
+preventing the spread of disease.
+

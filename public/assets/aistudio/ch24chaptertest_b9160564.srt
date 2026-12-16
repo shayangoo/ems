@@ -1,0 +1,318 @@
+1
+00:00:00,000 --> 00:00:02,783
+Question 1 
+1 part 1 of 1 point 
+You are called to the scene of a 13-year-old male with a fever and cough. Upon assessment, you note a red 
+blotch rash on the face and trunk, and small bluish-white spots on the inside of the cheeks. Based on this 
+presentation, the patient likely has: 
+A. shingles. 
+B. measles. 
+C. hepatitis A. 
+D. chickenpox. 
+Nice work! 
+CORRECT. Measles starts with a fever, cough, and eye irritation. It may also include small white or bluish-
+with spots on the inside of the cheek. Within 3-7 days of these symptoms, a red blotchy rash appears on 
+the face and spreads to the trunk and the rest of the body.
+
+2
+00:00:06,100 --> 00:00:06,683
+Question 2 
+1 part 1 of 1 point 
+According to the systemic inflammatory response syndrome (SIRS) system, which of these criteria would not 
+contribute to a patient's likelihood of developing sepsis? 
+A. Temperature of 95.3°F 
+B. Respiratory rate of 32 
+C. Systolic blood pressure of 76 
+D. Heart rate of 87 
+Fantastic! 
+CORRECT. A heart rate over 90 is a criterion that contributes to risk of sepsis according to SIRS.
+
+3
+00:00:09,600 --> 00:00:10,233
+Question 3 
+1 part 1 of 1 point 
+Which of these statements about sepsis is most accurate? 
+A. Treatment of sepsis has changed and improved over time, but the definition of the condition has 
+remained relatively unchanged. 
+B. The exact pathway for the development of sepsis remains unclear, and most cases do not have a 
+clearly defined source. 
+C. Patients who use urinary catheters are at a decreased risk of sepsis because catheter use makes it 
+harder for microbes to enter the urinary tract. 
+D. Infections of the lungs commonly lead to sepsis, but sepsis is not typically associated with cases of 
+pneumonia. 
+Fantastic! 
+CORRECT. In spite of what we have learned about sepsis, especially in the last 20 years, there is much we 
+still do not know. The exact pathway for development of sepsis is not clear. Many, perhaps even most, 
+cases of sepsis do not have clearly defined sources.
+
+4
+00:00:12,550 --> 00:00:14,116
+Question 4 
+1 part 1 of 1 point 
+You have been called to the scene of an 83-year-old woman with a high fever who reports chills and shortness 
+of breath. She is tachypnic and showing signs of pain upon inspiration. You talk with her a bit and she seems 
+confused and unaware of where she is, who she is, or who you are. Based on this presentation, the patient likely 
+has: 
+A. pneumonia. 
+B. pertussis. 
+C. hepatitis A. 
+D. croup. 
+Good job! 
+CORRECT. Signs and symptoms of pneumonia include fever, chills, shortness of breath, tachypnea, chest 
+pain that worsens on inspiration, and a productive cough. In the elderly, altered mental status is a 
+common sign of pneumonia.
+
+5
+00:00:15,800 --> 00:00:17,433
+Question 5 
+1 part 1 of 1 point 
+Which of these is the most important thing you can do when treating patients during a public crisis related to a 
+newly recognized infectious disease? 
+A. Tell patients not to worry because new reports exaggerate the severity of these diseases. 
+B. Gather data about patient signs and symptoms and report them to the local health department. 
+C. Share information with patients about the prevalence of the disease. 
+D. Follow the recommendations of the CDC and your local health department. 
+Excellent! 
+CORRECT. When an outbreak of a newly recognized infectious disease occurs, remain calm, understand 
+that news reports may exaggerate the extent of the number of ill or the ease with which the diseases is 
+spread, and follow the recommendations of the CDC and your local health department.
+
+6
+00:00:18,366 --> 00:00:20,166
+Question 6 
+1 part 1 of 1 point 
+Which of these best describes a difference between the systemic inflammatory response syndrome (SIRS) and 
+the quick sepsis-related organ failure assessment (qSOFA)? 
+A. SIRS relies on the measurement of exhaled carbon dioxide to detect sepsis, whereas qSOFA uses a 
+variety of measures. 
+B. SIRS creates a score based on the number of abnormal findings, whereas qSOFA uses the presence 
+of two or more specific criteria. 
+C. SIRS is more commonly used in the intensive care setting, whereas qSOFA is more commonly used 
+in prehospital assessments. 
+D. SIRS is used to predict the likelihood a patient will develop sepsis, whereas qSOFA is used to predict 
+the likelihood of patient death from sepsis. 
+Well done! 
+CORRECT. Although somewhat debunked, SIRS criteria are meant to evaluate the risk that an adult patient 
+with a documented or suspected infection will develop sepsis. qSOFA predicts whether a septic patient
+
+7
+00:00:21,616 --> 00:00:23,266
+Question 7 
+1 part 1 of 1 point 
+You have been called to the scene of a single vehicle crash. The victim lost control of the vehicle on an icy road 
+and hit a tree. He shows signs of facial injury with bleeding, but is conscious and aware of his surroundings. 
+Before you begin providing care to him, he tells you that he has HIV and is currently taking medication that has 
+helped suppress his viral load. Based on this information, which of these actions should you take? 
+A. Take Standard Precautions while providing care for the patient. 
+B. Avoid direct contact with the patient but provide him with dressings he can apply himself. 
+C. Call medical direction and ask how you should proceed. 
+D. Provide care without using precautions because his viral load is suppressed. 
+Nice work! 
+CORRECT. Health care providers can avoid infection with HIV/AIDS by using Standard Precautions.
+
+8
+00:00:24,450 --> 00:00:26,350
+Question 8 
+1 part 1 of 1 point 
+What is the most important thing you can do for a stable septic patient? 
+A. Open and maintain the patient's airway. 
+B. Assess the patient using capnography. 
+C. Notify the emergency department that the patient may be septic. 
+D. Attempt to lower the patient's temperature. 
+Good job! 
+CORRECT. Earlier diagnosis of sepsis leads to earlier treatment, which leads to higher survival rates. In 
+the stable septic patient, probably the most important thing you can do is notify the emergency 
+department that the patient is septic.
+
+9
+00:00:27,683 --> 00:00:29,100
+Question 9 
+1 part 1 of 1 point 
+You are called to the scene of a patient with influenza. She tells you her symptoms started about 5 days ago and 
+that she began taking antiviral medication 2 days ago. Her symptoms have not improved since taking the 
+medication. What is the most likely reason the medication has been ineffective? 
+A. Antiviral medications for the flu work against the strains of the virus that are expected to be 
+prevalent that year, and the medication isn't effective against the strain this patient has. 
+B. Antiviral medications are not effective against the flu because it is caused by bacteria rather than a 
+virus. 
+C. Antiviral medication is often ineffective because the flu virus is capable of rapidly mutating inside 
+the body. 
+D. Antiviral medications for the flu must be started within 2 days of symptom onset to be effective. 
+Well done! 
+CORRECT. Antiviral medications can lessen the severity of influenza or shorten its duration, but these 
+medications must be started within 48 hours of symptom onset. If they are started later, they have little or
+
+10
+00:00:30,350 --> 00:00:31,816
+Question 10 0 
+1 part 1 of 1 point 
+Which of these most accurately describes the pathophysiology of sepsis? 
+A. Vasoconstriction and internal fluid retention lead to shock that does not respond to intravenous 
+fluids. 
+B. More than one type of infectious agent invades the body, limiting the immune system's response to 
+each agent. 
+C. The body overreacts to an infection and secretes substances that hurt cells, tissues, and organs. 
+D. An infectious agent in the body multiplies very rapidly, overwhelming the body's natural immune 
+response. 
+Well done! 
+CORRECT. Sepsis is a life-threatening condition resulting from an abnormal and counterproductive 
+response by the body that causes damage to tissues and organs. The body overreacts and secretes 
+substances that hurt the body. Septic shock occurs when these changes result in shock and hypotension 
+that do not respond to intravenous fluid.
+
+11
+00:00:33,500 --> 00:00:34,316
+Question 11 
+1 part 1 of 1 point 
+Which of these individuals is likely in the incubation period of chickenpox? 
+A. A patient whose rash and fever went away a week ago 
+B. A patient with a fever and a rash on the abdomen and back that began 3 days ago 
+C. A patient who was exposed 6 days ago but does not yet have a fever or rash 
+D. A patient who was vaccinated last year, exposed 4 weeks ago, and shows no signs 
+Fantastic! 
+CORRECT. The time from exposure to the first symptom is called the incubation period. The patient has 
+been exposed but has yet to show the common signs of chickenpox, meaning he is in the incubation 
+period.
+
+12
+00:00:36,050 --> 00:00:38,216
+Question 12 
+1 part 1 of 1 point 
+Why is Lyme disease not considered a communicable disease? 
+A. The condition is not fatal. 
+B. A person can only pass the disease to another via contact with blood. 
+C. A person with the disease cannot pass it to another person. 
+D. It is spread by an insect, not a bacteria, virus, or microbe. 
+Nice work! 
+CORRECT. Infectious diseases are spread by bacteria, viruses, and other microbes. A communicable 
+disease is passed from one person to another. In the case of Lyme disease, the infectious bacteria are 
+spread through a tick's bite but cannot be transmitted from one person to another.
+
+13
+00:00:39,250 --> 00:00:40,033
+Question 13 
+1 part 1 of 1 point 
+You have been called to the scene of a 19-year-old college student who is at his parents' house for the weekend. 
+The patient complains of sensitivity to light and nausea. He also has a headache and is covered in what appears 
+to be a red rash that does not blanch when pressed. Your partner asks the patient to sit up straight and then 
+bring his chin down to his chest. This assessment technique, if found to be positive, is most specific to: 
+A. hepatitis C. 
+B. tuberculosis. 
+C. meningitis. 
+D. shingles. 
+Nice work! 
+CORRECT. Meningitis typically starts with an abrupt onset of fever, nausea, vomiting, severe headache, 
+nuchal rigidity, and photophobia. To test the patient for nuchal rigidity, ask him to bring his chin down to 
+the chest. Inability or difficulty in doing so suggests irritation of the meninges.
+
+14
+00:00:41,083 --> 00:00:42,133
+Question 14 
+1 part 1 of 1 point 
+Which of these preventive measures is useful against all communicable diseases? 
+A. Covering sneezes and coughs 
+B. Hand washing 
+C. Vaccination 
+D. Standard Precautions 
+Excellent! 
+CORRECT. Standard Precautions are extremely useful for helping prevent all communicable diseases.
+
+15
+00:00:43,133 --> 00:00:44,283
+Question 15 
+1 part 1 of 1 point 
+While caring for a patient known to have hepatitis B, you are splattered across the face with blood. You were not 
+wearing eye protection at the time and some of the blood got onto your eyeball. You have never received your 
+hepatitis B vaccination. Which of these postexposure actions would not lower your risk of developing hepatitis 
+B? 
+A. Washing your eye with water 
+B. Taking antiviral medication 
+C. Having the vaccination 
+D. Receiving immune globulin 
+Well done! 
+CORRECT. Postexposure prophylaxis in the form of certain antiviral medication may be given following 
+exposure to HIV/AIDS, but it is not commonly used following exposure to hepatitis B.
+
+16
+00:00:45,700 --> 00:00:47,383
+Question 16 
+1 part 1 of 1 point 
+Which of these patients is at the lowest risk of developing sepsis? 
+A. An elderly patient who is recovering from abdominal surgery 
+B. A patient with a compromised immune system who has a permanent gastrostomy tube 
+C. A pediatric patient who has developed pneumonia in both lungs 
+D. A college-aged patient who has a fracture of the arm after a skateboard crash 
+Nice work! 
+CORRECT. Lung infections, gastrointestinal infections, genitourinary infections, and significant openings 
+of the skin all carry an increased risk for developing sepsis, but a broken arm does not. Additionally, very 
+young patients, elderly patients, and patients with compromised immune systems are at an increased risk 
+of sepsis, whereas young adult patients are not.
+
+17
+00:00:48,183 --> 00:00:49,366
+Question 17 
+1 part 1 of 1 point 
+Which of these statements about bacteria is false? 
+A. Some bacteria inside the body are good and necessary to survival. 
+B. Over time, bacteria have developed resistance to some antibiotics. 
+C. Sepsis is a serious and sometimes deadly complication of bacterial infection. 
+D. Bacteria need to be inside the body in order to reproduce. 
+Well done! 
+CORRECT. Bacteria are cells that are capable of reproducing both inside and outside of the body. Viruses, 
+on the other hand, must be inside the body to reproduce.
+
+18
+00:00:50,333 --> 00:00:51,350
+Question 18 
+1 part 1 of 1 point 
+What role do health care workers play in handling public crises related to newly recognized infectious diseases? 
+A. They implement the steps outlined by the CDC and other agencies to reduce the number of people 
+who become infected. 
+B. They report information about the outbreaks to the public and share information about the 
+prevalence and spread of the conditions. 
+C. They disseminate information about diseases and their treatment to health care providers and 
+institutions. 
+D. They work closely with local health departments to determine the microbes responsible for the 
+disease and how to treat them. 
+Good job! 
+CORRECT. When newly recognized infectious diseases cause public-health crises, health care workers 
+implement the steps determined by the CDC, WHO, and other national and international agencies. This 
+significantly reduces the number of people who become infected and ill.
+
+19
+00:00:52,300 --> 00:00:53,316
+Question 19 
+1 part 1 of 1 point 
+According to the signs of systemic inflammatory response syndrome (SIRS), which of these infection patients 
+has an increased risk of sepsis? 
+A. A patient with a systolic blood pressure of 75 mmHg and a respiratory rate of 18 
+B. A patient with a heart rate of 88 and a temperature of 99.6° 
+C. A patient with respiratory rate of 19 and a heart rate of 112 
+D. A patient with a temperature of 95.4°F and a respiratory rate of 28 
+Excellent! 
+CORRECT. A temperature lower than 96.8°F and a respiratory rate greater than 20 are both factors that 
+increase the risk of sepsis according to SIRS.
+
+20
+00:00:54,183 --> 00:00:56,133
+Question 20 
+1 part 1 of 1 point 
+Mumps infection is primarily spread through: 
+A. saliva and droplets. 
+B. all body fluids. 
+C. airborne droplets and direct contact. 
+D. blood and saliva. 
+Fantastic! 
+CORRECT. Mumps is spread through droplets and contact with a patient's saliva.
+
+21
+00:00:56,133 --> 00:00:58,756
+My score 
+bmitted 12/09/26 at 01:23 PM 100% 
+20/20 pts 
+This assignment contains: 
+20 Questions 
+Study Plan updated! 
+Your Study Plan will recommend what to study next based on your 
+assignment results.
+

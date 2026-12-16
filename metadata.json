@@ -1,0 +1,6 @@
+{
+  "name": "EMS Recall",
+  "description": "Spaced-repetition flashcard study app with embedded EMS Pearson Chapters 24-28 multiple-choice question banks and answer rationales.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
